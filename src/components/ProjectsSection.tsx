@@ -6,6 +6,7 @@ import quizImg from "../assets/quiz-master.png";
 import a2zImg from "../assets/a2z.png";
 import financeImg from "../assets/finance.png";
 import webArchImg from "../assets/web-arch.png";
+import hiretrack from "../assets/hiretrack.png";
 
 
 const projects = [
@@ -57,13 +58,15 @@ const projects = [
   },
   {
     id: 6,
-    title: "Modern Web Architecture",
-    category: "articles",
-    technologies: ["Microservices", "Docker", "AWS"],
+    title: "HireTrack",
+    category: "Education",
+    technologies: ["React.js", "Node.js", "AWS"],
     duration: "2 weeks",
-    description: "In-depth article series about building scalable web applications using modern architecture patterns and cloud technologies.",
-    image: webArchImg,
-    bgColor: "from-indigo-500 to-purple-600"
+    description: "This centralized platform allows users to effortlessly track job applications, monitor hiring pipeline stages, and manage interview schedules in real time. Designed for efficiency, it provides data-driven insights and visual dashboards to streamline the entire recruitment and job-hunting process.",
+    image: hiretrack,
+    bgColor: "from-indigo-500 to-purple-600",
+    demoLink:"http://ec2-13-201-79-191.ap-south-1.compute.amazonaws.com/",
+    repoLink:"https://github.com/imvikas31/hiretrack"
   },
   {
     id: 7,
